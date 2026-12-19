@@ -54,7 +54,7 @@ Run the eight stages in order. Each maps to a module in `shorts_generator/`.
    - **Quotable lines** — tight, screenshot-worthy phrasing
    - **Story peaks** — climax of a narrative arc
    - **Practical value** — actionable insight a viewer will save
-   Each candidate gets `start_time`, `end_time`, `score` 0–100, `title`, `hook_sentence`, `virality_reason`. Aim for 30–75s clips unless content dictates otherwise.
+   Each candidate gets `start_time`, `end_time`, `score` 0–100, `title`, `hook_sentence`, `virality_reason`. Clips must be 30–60s (`MIN_CLIP_SECONDS` / `MAX_CLIP_SECONDS`) and start on the hook sentence.
 6. **Dedupe** — collapse overlaps. Rule: if two candidates overlap > 50%, keep the higher score, drop the other.
 7. **Top-N selection** — sort surviving candidates by score, take `num_clips`.
 8. **Vertical auto-crop** (`clipper.py`) — render each highlight at `aspect_ratio`. Auto-handles face tracking and screen recordings; no Haar cascades.
